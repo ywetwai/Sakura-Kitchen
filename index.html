@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakura Kitchen | Menu &amp; Table Reservation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <span class="brand-tag">WEB FRONTEND SHOWCASE</span>
+        <h1>Sakura Kitchen</h1>
+        <p class="tagline">Interactive Menu Catalog &amp; Reservation Request Demo</p>
+      </div>
+      <div class="category-bar" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" type="button" data-category="All">All</button>
+        <button class="tab-btn" type="button" data-category="Mains">Mains</button>
+        <button class="tab-btn" type="button" data-category="Bowls &amp; Noodles">Bowls &amp; Noodles</button>
+        <button class="tab-btn" type="button" data-category="Drinks">Drinks</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <section class="menu-section" aria-label="Menu items">
+      <div class="section-head">
+        <h2>Menu</h2>
+        <span id="itemCount" class="count-pill">0 items</span>
+      </div>
+      <div id="menuGrid" class="menu-grid"></div>
+    </section>
+
+    <aside class="booking-panel" aria-label="Reservation and order summary">
+      <div class="panel-card">
+        <h2>Selected Items</h2>
+        <ul id="selectedList" class="selected-list"></ul>
+        <div class="total-row">
+          <span>Estimated Total</span>
+          <strong id="totalPrice">¥0</strong>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+          <h3>Table Reservation</h3>
+          <div class="field">
+            <label for="guestName">Guest Name *</label>
+            <input id="guestName" name="guestName" type="text" placeholder="e.g. Hana Sato" required />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="guestCount">Guests *</label>
+              <select id="guestCount" name="guestCount">
+                <option value="1">1 person</option>
+                <option value="2" selected>2 people</option>
+                <option value="3">3 people</option>
+                <option value="4">4 people</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="visitTime">Time *</label>
+              <select id="visitTime" name="visitTime">
+                <option value="12:00">12:00</option>
+                <option value="12:30">12:30</option>
+                <option value="18:00">18:00</option>
+                <option value="19:00">19:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="notes">Dietary / Seating Notes</label>
+            <input id="notes" name="notes" type="text" placeholder="Optional notes" />
+          </div>
+          <button type="submit" class="btn-primary">Confirm Reservation</button>
+        </form>
+
+        <div id="confirmationBox" class="confirmation-box" hidden></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
