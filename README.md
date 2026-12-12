@@ -14,7 +14,7 @@ An interactive restaurant menu catalog and table reservation demo built with HTM
 - `index.html` — Page structure for the menu tabs, dish cards, and reservation form.
 - `style.css` — Layout, responsive grid styling, and button/card styles.
 - `app.js` — Category filtering, cart state, price formatting, and reservation summary logic.
-- `README.md` — Project overview.
+
 
 ## Tech Stack
 
